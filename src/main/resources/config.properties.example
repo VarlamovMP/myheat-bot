@@ -1,0 +1,18 @@
+# Конфигурация Telegram бота
+bot.token=YOUR_TELEGRAM_BOT_TOKEN
+bot.username=YOUR_BOT_USERNAME
+
+# Конфигурация MyHeat API
+myheat.api.key=YOUR_MYHEAT_API_KEY
+myheat.api.url=https://my2.myheat.net/api/request/
+myheat.username=YOUR_MYHEAT_USERNAME
+myheat.password=YOUR_MYHEAT_PASSWORD
+
+# Конфигурация для веб-авторизации (обход API)
+myheat.web.url=https://my.myheat.net
+myheat.device.id=YOUR_DEVICE_ID
+
+# Прокси для Telegram (Clash/v2rayN). type: http | socks | none
+proxy.type=http
+proxy.host=127.0.0.1
+proxy.port=10809

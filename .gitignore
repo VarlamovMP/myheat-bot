@@ -1,0 +1,23 @@
+# Build
+target/
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+logs/
+*.log
+
+# Secrets
+src/main/resources/config.properties
+**/config.properties
+!**/config.properties.example
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
